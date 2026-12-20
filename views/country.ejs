@@ -1,110 +1,89 @@
 <% layout('./layout/page.ejs') %>
 
-    <div class="shell">
+    <section class="hero-wrap">
+        <div class="shell">
+            <div class="hero-card" style="background-image: url('<%= picture %>')">
+                <div class="hero-overlay"></div>
 
-        <header class="topbar">
-            <nav class="topbar-nav">
-                <a href="/">Главная</a>
-                <a href="/russia">Россия</a>
-                <a href="/china">Китай</a>
-                <a href="/france">Франция</a>
-            </nav>
-            <div class="brand">COUNTRIES</div>
-        </header>
-
-        <section class="hero">
-            <div class="hero-title">
-                <h1>
-                    <%= title %>
-                </h1>
-            </div>
-
-            <figure class="hero-media">
-                <img src="<%= picture %>" alt="<%= title %>">
-            </figure>
-
-            <div class="hero-caption">
-                <span class="hero-index">01</span>
-                <span class="hero-line"></span>
-                <span class="hero-caption-text">ИДЕИ<br>СТРАНЫ<br>ВПЕЧАТЛЕНИЯ</span>
-            </div>
-
-            <div class="hero-copy">
-                <h2>НЕСКОЛЬКО СЛОВ<br>О НАШЕЙ СТРАНЕ</h2>
-                <p>
-                    <%= desc %>
-                </p>
-                <a class="btn-pill" href="/">
-                    КО ВСЕМ СТРАНАМ
-                    <span class="btn-arrow">→</span>
-                </a>
-            </div>
-
-            <div class="hero-foot">
-                <div class="hero-pages">
-                    <span class="active">01</span>
-                    <span>02</span>
-                    <span>03</span>
+                <div class="hero-top">
+                    <div class="hero-kicker">Мировая география · 2024</div>
+                    <div class="hero-badge">01</div>
                 </div>
-                <div class="hero-scroll">
-                    ЛИСТАЙТЕ ВНИЗ
-                    <span class="scroll-dot">↓</span>
+
+                <div class="hero-title-wrap">
+                    <h1 class="hero-title">
+                        <%= title %>
+                    </h1>
+                </div>
+
+                <div class="hero-bottom">
+                    <div class="hero-desc-box">
+                        <div class="hero-desc-label">Несколько слов о стране</div>
+                        <p class="hero-desc">
+                            <%= desc %>
+                        </p>
+                    </div>
+
+                    <a href="/" class="btn-dark">
+                        Ко всем странам
+                        <span class="btn-circle">→</span>
+                    </a>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section class="info-row">
-            <div class="info-col">
-                <span class="info-num">01</span>
-                <h3>НАЗВАНИЕ</h3>
-                <p>
-                    <%= title %>
-                </p>
+    <section class="section">
+        <div class="shell">
+            <div class="section-head">
+                <h2>Как это работает</h2>
             </div>
-            <div class="info-col">
-                <span class="info-num">02</span>
-                <h3>СТОЛИЦА И ЯЗЫК</h3>
-                <p>Данные о стране — в описании выше.</p>
-            </div>
-            <div class="info-col">
-                <span class="info-num">03</span>
-                <h3>ИНТЕРЕСНЫЕ ФАКТЫ</h3>
-                <p>Смотрите текст в карточке страны.</p>
-            </div>
-            <div class="info-btn">
-                <span class="round-arrow">→</span>
-                <span class="info-btn-text">ВСЕ СТРАНЫ</span>
-            </div>
-        </section>
 
-        <footer class="footer">
-            <div class="footer-title">ДРУГИЕ СТРАНЫ</div>
-            <div class="footer-cards">
-                <a class="mini-card" href="/russia">
-                    <img src="/images/russia.jpg" alt="Россия">
-                    <div class="mini-card-body">
-                        <div class="mini-card-name">РОССИЯ</div>
-                        <div class="mini-card-sub">ЕВРОПА / АЗИЯ</div>
-                    </div>
-                    <span class="mini-card-num">01</span>
-                </a>
-                <a class="mini-card" href="/china">
-                    <img src="/images/china.jpg" alt="Китай">
-                    <div class="mini-card-body">
-                        <div class="mini-card-name">КИТАЙ</div>
-                        <div class="mini-card-sub">АЗИЯ</div>
-                    </div>
-                    <span class="mini-card-num">02</span>
-                </a>
-                <a class="mini-card" href="/france">
-                    <img src="/images/france.jpg" alt="Франция">
-                    <div class="mini-card-body">
-                        <div class="mini-card-name">ФРАНЦИЯ</div>
-                        <div class="mini-card-sub">ЕВРОПА</div>
-                    </div>
-                    <span class="mini-card-num">03</span>
-                </a>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-num">01</div>
+                    <h3>Выберите страну</h3>
+                    <p>Откройте карточку страны из списка на главной или через меню сверху.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">02</div>
+                    <h3>Изучите описание</h3>
+                    <p>Столица, язык, валюта, население и интересные факты собраны в одном месте.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">03</div>
+                    <h3>Перейдите дальше</h3>
+                    <p>Внизу страницы — карточки других стран, чтобы продолжить знакомство.</p>
+                </div>
             </div>
-        </footer>
+        </div>
+    </section>
 
-    </div>
+    <section class="section section-bottom">
+        <div class="shell">
+            <div class="section-head">
+                <h2>Другие страны</h2>
+            </div>
+
+            <div class="cards-grid">
+                <% others.forEach(function(country){ %>
+                    <a class="country-card" href="/<%= country.code %>">
+                        <div class="country-card-img" style="background-image: url('/images/<%= country.image %>')">
+                        </div>
+                        <div class="country-card-body">
+                            <div class="country-card-name">
+                                <%= country.name %>
+                            </div>
+                            <div class="country-card-sub">
+                                <%= country.region %>
+                            </div>
+                        </div>
+                        <div class="country-card-bottom">
+                            <span>Подробнее</span>
+                            <span class="btn-circle dark">→</span>
+                        </div>
+                    </a>
+                    <% }); %>
+            </div>
+        </div>
+    </section>

@@ -14,40 +14,37 @@
 
 <body>
 
-    <nav class="navbar navbar-expand-lg site-nav">
-        <div class="container-fluid">
-            <a class="navbar-brand site-brand" href="/">
-                <span class="brand-mark">С</span>
-                <span class="brand-text">СТРАНЫ</span>
-            </a>
+    <header class="site-header">
+        <div class="shell header-inner">
+            <a class="site-logo" href="/">Страны</a>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+            <nav class="site-nav">
+                <a href="/" class="nav-pill">Главная</a>
+                <a href="/russia" class="nav-link">Россия</a>
+                <a href="/china" class="nav-link">Китай</a>
+                <a href="/france" class="nav-link">Франция</a>
+            </nav>
 
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0 site-nav-list">
-                    <li class="nav-item"><a class="nav-link" href="/">Главная</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/russia">Россия</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/china">Китай</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/india">Индия</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/usa">США</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/indonesia">Индонезия</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/pakistan">Пакистан</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/brazil">Бразилия</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/nigeria">Нигерия</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/bangladesh">Бангладеш</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/japan">Япония</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/germany">Германия</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/france">Франция</a></li>
-                </ul>
-            </div>
+            <a href="/#countries" class="header-cta">Все страны <span class="cta-dot">→</span></a>
         </div>
-    </nav>
+    </header>
 
     <%- body %>
+
+        <footer class="site-footer">
+            <div class="shell footer-inner">
+                <div>
+                    <div class="footer-logo">Страны</div>
+                    <div class="footer-sub">12 стран · интересные факты</div>
+                </div>
+                <div class="footer-links">
+                    <a href="/">Главная</a>
+                    <a href="/russia">Россия</a>
+                    <a href="/china">Китай</a>
+                    <a href="/france">Франция</a>
+                </div>
+            </div>
+        </footer>
 
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
             integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"

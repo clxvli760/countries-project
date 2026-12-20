@@ -1,6 +1,186 @@
 <% layout('./layout/page.ejs') %>
 
-  <h1>
-    <%= title %>
-  </h1>
-  <p>Welcome to <%= title %> </p>
+  <section class="hero-wrap">
+    <div class="shell">
+      <div class="hero-card" style="background-image: url('/images/travel.jpg')">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-top">
+          <div class="hero-kicker">12 стран · интересные факты</div>
+          <div class="hero-badge">01</div>
+        </div>
+
+        <div class="hero-title-wrap">
+          <h1 class="hero-title">Страны<br><span class="hero-title-italic">мира</span></h1>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-desc-box">
+            <div class="hero-desc-label">Добро пожаловать</div>
+            <p class="hero-desc">Выберите страну, чтобы узнать о ней больше: столица, язык, валюта, население и
+              интересные факты.</p>
+          </div>
+
+          <a href="#countries" class="btn-dark">
+            Смотреть список
+            <span class="btn-circle">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="countries">
+    <div class="shell">
+      <div class="section-head">
+        <h2>Найдите свою страну</h2>
+        <p class="section-sub">12 стран — каждая ровно один раз.</p>
+      </div>
+
+      <div class="cards-grid">
+        <a class="country-card" href="/russia">
+          <div class="country-card-img" style="background-image: url('/images/russia.jpg')"></div>
+          <div class="country-card-body">
+            <div class="country-card-name">Россия</div>
+            <div class="country-card-sub">Европа / Азия</div>
+          </div>
+          <div class="country-card-bottom">
+            <span>Подробнее</span>
+            <span class="btn-circle dark">→</span>
+          </div>
+        </a>
+
+        <a class="country-card" href="/china">
+          <div class="country-card-img" style="background-image: url('/images/china.jpg')"></div>
+          <div class="country-card-body">
+            <div class="country-card-name">Китай</div>
+            <div class="country-card-sub">Азия</div>
+          </div>
+          <div class="country-card-bottom">
+            <span>Подробнее</span>
+            <span class="btn-circle dark">→</span>
+          </div>
+        </a>
+
+        <a class="country-card" href="/india">
+          <div class="country-card-img" style="background-image: url('/images/india.jpg')"></div>
+          <div class="country-card-body">
+            <div class="country-card-name">Индия</div>
+            <div class="country-card-sub">Азия</div>
+          </div>
+          <div class="country-card-bottom">
+            <span>Подробнее</span>
+            <span class="btn-circle dark">→</span>
+          </div>
+        </a>
+
+        <a class="country-card" href="/usa">
+          <div class="country-card-img" style="background-image: url('/images/usa.jpg')"></div>
+          <div class="country-card-body">
+            <div class="country-card-name">США</div>
+            <div class="country-card-sub">Северная Америка</div>
+          </div>
+          <div class="country-card-bottom">
+            <span>Подробнее</span>
+            <span class="btn-circle dark">→</span>
+          </div>
+        </a>
+
+        <a class="country-card" href="/indonesia">
+          <div class="country-card-img" style="background-image: url('/images/indonesia.jpg')"></div>
+          <div class="country-card-body">
+            <div class="country-card-name">Индонезия</div>
+            <div class="country-card-sub">Азия</div>
+          </div>
+          <div class="country-card-bottom">
+            <span>Подробнее</span>
+            <span class="btn-circle dark">→</span>
+          </div>
+        </a>
+
+        <a class="country-card" href="/pakistan">
+          <div class="country-card-img" style="background-image: url('/images/pakistan.jpg')"></div>
+          <div class="country-card-body">
+            <div class="country-card-name">Пакистан</div>
+            <div class="country-card-sub">Азия</div>
+          </div>
+          <div class="country-card-bottom">
+            <span>Подробнее</span>
+            <span class="btn-circle dark">→</span>
+          </div>
+        </a>
+
+        <a class="country-card" href="/brazil">
+          <div class="country-card-img" style="background-image: url('/images/brazil.jpg')"></div>
+          <div class="country-card-body">
+            <div class="country-card-name">Бразилия</div>
+            <div class="country-card-sub">Южная Америка</div>
+          </div>
+          <div class="country-card-bottom">
+            <span>Подробнее</span>
+            <span class="btn-circle dark">→</span>
+          </div>
+        </a>
+
+        <a class="country-card" href="/nigeria">
+          <div class="country-card-img" style="background-image: url('/images/nigeria.jpg')"></div>
+          <div class="country-card-body">
+            <div class="country-card-name">Нигерия</div>
+            <div class="country-card-sub">Африка</div>
+          </div>
+          <div class="country-card-bottom">
+            <span>Подробнее</span>
+            <span class="btn-circle dark">→</span>
+          </div>
+        </a>
+
+        <a class="country-card" href="/bangladesh">
+          <div class="country-card-img" style="background-image: url('/images/bangladesh.jpg')"></div>
+          <div class="country-card-body">
+            <div class="country-card-name">Бангладеш</div>
+            <div class="country-card-sub">Азия</div>
+          </div>
+          <div class="country-card-bottom">
+            <span>Подробнее</span>
+            <span class="btn-circle dark">→</span>
+          </div>
+        </a>
+
+        <a class="country-card" href="/japan">
+          <div class="country-card-img" style="background-image: url('/images/japan.jpg')"></div>
+          <div class="country-card-body">
+            <div class="country-card-name">Япония</div>
+            <div class="country-card-sub">Азия</div>
+          </div>
+          <div class="country-card-bottom">
+            <span>Подробнее</span>
+            <span class="btn-circle dark">→</span>
+          </div>
+        </a>
+
+        <a class="country-card" href="/germany">
+          <div class="country-card-img" style="background-image: url('/images/germany.jpg')"></div>
+          <div class="country-card-body">
+            <div class="country-card-name">Германия</div>
+            <div class="country-card-sub">Европа</div>
+          </div>
+          <div class="country-card-bottom">
+            <span>Подробнее</span>
+            <span class="btn-circle dark">→</span>
+          </div>
+        </a>
+
+        <a class="country-card" href="/france">
+          <div class="country-card-img" style="background-image: url('/images/france.jpg')"></div>
+          <div class="country-card-body">
+            <div class="country-card-name">Франция</div>
+            <div class="country-card-sub">Европа</div>
+          </div>
+          <div class="country-card-bottom">
+            <span>Подробнее</span>
+            <span class="btn-circle dark">→</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
