@@ -398,3 +398,84 @@ a {
     grid-template-columns: 1fr;
   }
 }
+
+.site-nav {
+  background: rgba(240, 244, 247, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 10px 0;
+}
+
+.site-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #1d3b2a !important;
+  font-family: 'Playfair Display', Georgia, serif;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #1d3b2a;
+  color: #fff;
+  font-size: 16px;
+  letter-spacing: 0;
+}
+
+.brand-text {
+  font-size: 16px;
+}
+
+.site-nav-list {
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+
+.site-nav-list .nav-link {
+  color: #2b2f33 !important;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 6px 4px;
+  transition: color 0.2s ease;
+}
+
+.site-nav-list .nav-link:hover {
+  color: #1d3b2a !important;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.hero-copy {
+  background: rgba(255, 255, 255, 0.35);
+  color: #111;
+  padding: 20px 22px;
+  border-radius: 14px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  max-width: 420px;
+}
+
+.hero-copy h2 {
+  color: #111;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
+}
+
+.hero-copy p {
+  color: #1f2428;
+  line-height: 1.65;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.5);
+}
+
+.hero-copy .btn-pill {
+  margin-top: 6px;
+}
