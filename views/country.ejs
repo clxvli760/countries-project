@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <%= title %>
+    </title>
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+</head>
+
+<body>
+    <div class="shell">
+
+        <header class="topbar">
+            <nav class="topbar-nav">
+                <a href="/">Главная</a>
+                <a href="/russia">Россия</a>
+                <a href="/china">Китай</a>
+                <a href="/france">Франция</a>
+            </nav>
+            <div class="brand">COUNTRIES</div>
+            <div class="topbar-note">Учебный проект<br>2024</div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-title">
+                <h1>
+                    <%= title %>
+                </h1>
+            </div>
+
+            <figure class="hero-media">
+                <img src="<%= picture %>" alt="<%= title %>">
+            </figure>
+
+            <div class="hero-caption">
+                <span class="hero-index">01</span>
+                <span class="hero-line"></span>
+                <span class="hero-caption-text">ИДЕИ<br>СТРАНЫ<br>ВПЕЧАТЛЕНИЯ</span>
+            </div>
+
+            <div class="hero-copy">
+                <h2>НЕСКОЛЬКО СЛОВ<br>О НАШЕЙ СТРАНЕ</h2>
+                <p>
+                    <%= desc %>
+                </p>
+                <a class="btn-pill" href="/">
+                    КО ВСЕМ СТРАНАМ
+                    <span class="btn-arrow">→</span>
+                </a>
+            </div>
+
+            <div class="hero-foot">
+                <div class="hero-pages">
+                    <span class="active">01</span>
+                    <span>02</span>
+                    <span>03</span>
+                </div>
+                <div class="hero-scroll">
+                    ЛИСТАЙТЕ ВНИЗ
+                    <span class="scroll-dot">↓</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-row">
+            <div class="info-col">
+                <span class="info-num">01</span>
+                <h3>НАЗВАНИЕ</h3>
+                <p>
+                    <%= title %>
+                </p>
+            </div>
+            <div class="info-col">
+                <span class="info-num">02</span>
+                <h3>СТОЛИЦА И ЯЗЫК</h3>
+                <p>Данные о стране — в описании выше.</p>
+            </div>
+            <div class="info-col">
+                <span class="info-num">03</span>
+                <h3>ИНТЕРЕСНЫЕ ФАКТЫ</h3>
+                <p>Смотрите текст в карточке страны.</p>
+            </div>
+            <div class="info-btn">
+                <span class="round-arrow">→</span>
+                <span class="info-btn-text">ВСЕ СТРАНЫ</span>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-title">ДРУГИЕ СТРАНЫ</div>
+            <div class="footer-cards">
+                <a class="mini-card" href="/russia">
+                    <img src="/images/russia.jpg" alt="Россия">
+                    <div class="mini-card-body">
+                        <div class="mini-card-name">РОССИЯ</div>
+                        <div class="mini-card-sub">ЕВРОПА / АЗИЯ</div>
+                    </div>
+                    <span class="mini-card-num">01</span>
+                </a>
+                <a class="mini-card" href="/china">
+                    <img src="/images/china.jpg" alt="Китай">
+                    <div class="mini-card-body">
+                        <div class="mini-card-name">КИТАЙ</div>
+                        <div class="mini-card-sub">АЗИЯ</div>
+                    </div>
+                    <span class="mini-card-num">02</span>
+                </a>
+                <a class="mini-card" href="/france">
+                    <img src="/images/france.jpg" alt="Франция">
+                    <div class="mini-card-body">
+                        <div class="mini-card-name">ФРАНЦИЯ</div>
+                        <div class="mini-card-sub">ЕВРОПА</div>
+                    </div>
+                    <span class="mini-card-num">03</span>
+                </a>
+            </div>
+            <div class="footer-note">Учебный проект «Страны» · 2024</div>
+        </footer>
+
+    </div>
+</body>
+
+</html>
