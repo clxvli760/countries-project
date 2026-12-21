@@ -18,18 +18,18 @@ var images = {
 };
 
 var allCountries = [
-    { code: "ru", name: "Россия", image: "russia.jpg", region: "Европа / Азия" },
-    { code: "cn", name: "Китай", image: "china.jpg", region: "Азия" },
-    { code: "in", name: "Индия", image: "india.jpg", region: "Азия" },
-    { code: "us", name: "США", image: "usa.jpg", region: "Северная Америка" },
-    { code: "id", name: "Индонезия", image: "indonesia.jpg", region: "Азия" },
-    { code: "pk", name: "Пакистан", image: "pakistan.jpg", region: "Азия" },
-    { code: "br", name: "Бразилия", image: "brazil.jpg", region: "Южная Америка" },
-    { code: "ng", name: "Нигерия", image: "nigeria.jpg", region: "Африка" },
-    { code: "bd", name: "Бангладеш", image: "bangladesh.jpg", region: "Азия" },
-    { code: "jp", name: "Япония", image: "japan.jpg", region: "Азия" },
-    { code: "de", name: "Германия", image: "germany.jpg", region: "Европа" },
-    { code: "fr", name: "Франция", image: "france.jpg", region: "Европа" }
+    { code: "RU", name: "Россия", image: "russia.jpg", region: "Европа / Азия" },
+    { code: "CN", name: "Китай", image: "china.jpg", region: "Азия" },
+    { code: "IN", name: "Индия", image: "india.jpg", region: "Азия" },
+    { code: "US", name: "США", image: "usa.jpg", region: "Северная Америка" },
+    { code: "ID", name: "Индонезия", image: "indonesia.jpg", region: "Азия" },
+    { code: "PK", name: "Пакистан", image: "pakistan.jpg", region: "Азия" },
+    { code: "BR", name: "Бразилия", image: "brazil.jpg", region: "Южная Америка" },
+    { code: "NG", name: "Нигерия", image: "nigeria.jpg", region: "Африка" },
+    { code: "BD", name: "Бангладеш", image: "bangladesh.jpg", region: "Азия" },
+    { code: "JP", name: "Япония", image: "japan.jpg", region: "Азия" },
+    { code: "DE", name: "Германия", image: "germany.jpg", region: "Европа" },
+    { code: "FR", name: "Франция", image: "france.jpg", region: "Европа" }
 ];
 
 function getOthers(currentCode) {
@@ -51,7 +51,7 @@ router.get("/:code", async function (req, res, next) {
         title: country.name,
         picture: images[country.code],
         desc: country.description,
-        others: getOthers(country.code.toLowerCase())
+        others: getOthers(country.code)
     })
 });
 
