@@ -18,13 +18,22 @@
         <div class="shell">
             <nav class="navbar bg-body-tertiary">
                 <div class="container-fluid">
+    
                     <a class="navbar-brand" href="/">Страны</a>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                        aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
-                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    
+                    <!-- Кнопка «Войти» всегда отдельно, вне выпадающего списка -->
+                    <div class="d-flex align-items-center order-lg-3 ms-auto">
+                        <a class="btn btn-outline-dark btn-sm me-2" href="/logreg">Войти</a>
+    
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+    
+                    <!-- Выпадающий список со странами (без «Войти») -->
+                    <div class="collapse navbar-collapse order-lg-2" id="navbarSupportedContent">
                         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                             <li class="nav-item">
                                 <a class="nav-link" href="/">Главная</a>
@@ -36,11 +45,9 @@
                                     </a>
                                 </li>
                                 <% })} %>
-                                    <li class="nav-item">
-                                        <a class="nav-link" href="/logreg">Войти</a>
-                                    </li>
                         </ul>
                     </div>
+    
                 </div>
             </nav>
         </div>
