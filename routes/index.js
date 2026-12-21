@@ -3,7 +3,8 @@ var router = express.Router();
 
 /* GET home page. */
 router.get('/', function (req, res, next) {
-  res.cookie('greeting', 'Hi!!!').render('index', { title: 'Страны' });
+  req.session.country = "Россия";
+  res.render('index', { title: 'Страны' });
 });
 
 module.exports = router;
