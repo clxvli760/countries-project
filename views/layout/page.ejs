@@ -20,9 +20,11 @@
 
             <nav class="site-nav">
                 <a href="/" class="nav-pill">Главная</a>
-                <a href="/countries/RU" class="nav-link">Россия</a>
-                <a href="/countries/CN" class="nav-link">Китай</a>
-                <a href="/countries/FR" class="nav-link">Франция</a>
+                <% if(typeof nav=='object' && nav){ nav.forEach(function(item){ %>
+                    <a class="nav-link" href="/countries/<%= item.code %>">
+                        <%= item.name %>
+                    </a>
+                    <% })} %>
             </nav>
 
             <a href="/#countries" class="header-cta">Все страны <span class="cta-dot">→</span></a>
@@ -39,9 +41,11 @@
                 </div>
                 <div class="footer-links">
                     <a href="/">Главная</a>
-                    <a href="/countries/RU">Россия</a>
-                    <a href="/countries/CN">Китай</a>
-                    <a href="/countries/FR">Франция</a>
+                    <% if(typeof nav=='object' && nav){ nav.slice(0, 3).forEach(function(item){ %>
+                        <a href="/countries/<%= item.code %>">
+                            <%= item.name %>
+                        </a>
+                        <% })} %>
                 </div>
             </div>
         </footer>
