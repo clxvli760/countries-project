@@ -15,50 +15,41 @@
 <body>
 
     <header class="site-header">
-        <div class="shell">
-            <nav class="navbar bg-body-tertiary">
-                <div class="container-fluid">
-    
-                    <a class="navbar-brand" href="/">Страны</a>
-    
-                    <ul class="nav navbar-nav navbar-right d-flex align-items-center order-lg-3 ms-auto">
-                        <% if(user) { %>
-                            <form action="/logout" method="post">
-                                <li class="nav-item">
-                                    <button type="submit" class="nav-link">Выйти</button>
-                                </li>
-                            </form>
-                            <% } else { %>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="/logreg">Войти</a>
-                                </li>
-                                <% } %>
-                                    <li class="nav-item">
-                                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                                            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                                            aria-expanded="false" aria-label="Toggle navigation">
-                                            <span class="navbar-toggler-icon"></span>
-                                        </button>
-                                    </li>
+        <div class="shell header-inner">
+
+            <a class="site-logo" href="/">Страны</a>
+
+            <!-- Отдельное место под список стран -->
+            <div class="header-menu">
+                <button class="btn-menu" type="button" data-bs-toggle="collapse" data-bs-target="#countriesMenu"
+                    aria-expanded="false" aria-controls="countriesMenu">
+                    <span class="menu-icon"></span>
+                    <span class="menu-text">Страны</span>
+                </button>
+
+                <div class="collapse" id="countriesMenu">
+                    <ul class="menu-list">
+                        <li><a href="/">Главная</a></li>
+                        <% if(typeof nav=='object' && nav){ nav.forEach(function(item){ %>
+                            <li><a href="/countries/<%= item.code %>">
+                                    <%= item.name %>
+                                </a></li>
+                            <% }); } %>
                     </ul>
-    
-                    <div class="collapse navbar-collapse order-lg-2" id="navbarSupportedContent">
-                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                            <li class="nav-item">
-                                <a class="nav-link" href="/">Главная</a>
-                            </li>
-                            <% if(typeof nav=='object' && nav){ nav.forEach(function(item){ %>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="/countries/<%= item.code %>">
-                                        <%= item.name %>
-                                    </a>
-                                </li>
-                                <% })} %>
-                        </ul>
-                    </div>
-    
                 </div>
-            </nav>
+            </div>
+
+            <!-- Отдельное место под вход/выход -->
+            <div class="header-auth">
+                <% if(user) { %>
+                    <form action="/logout" method="post">
+                        <button type="submit" class="auth-btn">Выйти</button>
+                    </form>
+                    <% } else { %>
+                        <a class="auth-btn" href="/logreg">Войти</a>
+                        <% } %>
+            </div>
+
         </div>
     </header>
 
@@ -72,11 +63,9 @@
                 </div>
                 <div class="footer-links">
                     <a href="/">Главная</a>
-                    <% if(typeof nav=='object' && nav){ nav.slice(0, 3).forEach(function(item){ %>
-                        <a href="/countries/<%= item.code %>">
-                            <%= item.name %>
-                        </a>
-                        <% })} %>
+                    <a href="/countries/RU">Россия</a>
+                    <a href="/countries/CN">Китай</a>
+                    <a href="/countries/FR">Франция</a>
                 </div>
             </div>
         </footer>

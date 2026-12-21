@@ -1,14 +1,23 @@
 <% layout('./layout/page.ejs') %>
 
-  <% if(user) {%>
-    <h1>Привет <%= user.username %>
-    </h1>
-    <% }else{ %>
-      <h1>Привет незалогиненный пользователь</h1>
-      <% } %>
-
-        <p>Счетчик: <%= counter %>
-        </p>
+  <section class="welcome-bar">
+    <div class="shell welcome-inner">
+      <div class="welcome-text">
+        <% if(user) { %>
+          <h1>Привет, <%= user.username %>
+          </h1>
+          <% } else { %>
+            <h1>Привет, незалогиненный пользователь</h1>
+            <% } %>
+      </div>
+      <div class="welcome-counter">
+        <span class="counter-label">Счётчик посещений</span>
+        <span class="counter-value">
+          <%= counter %>
+        </span>
+      </div>
+    </div>
+  </section>
 
   <section class="hero-wrap">
     <div class="shell">
@@ -58,7 +67,6 @@
             <span class="btn-circle dark">→</span>
           </div>
         </a>
-
         <a class="country-card" href="/countries/CN">
           <div class="country-card-img" style="background-image: url('/images/china.jpg')"></div>
           <div class="country-card-body">
@@ -70,7 +78,6 @@
             <span class="btn-circle dark">→</span>
           </div>
         </a>
-
         <a class="country-card" href="/countries/IN">
           <div class="country-card-img" style="background-image: url('/images/india.jpg')"></div>
           <div class="country-card-body">
@@ -82,7 +89,6 @@
             <span class="btn-circle dark">→</span>
           </div>
         </a>
-
         <a class="country-card" href="/countries/US">
           <div class="country-card-img" style="background-image: url('/images/usa.jpg')"></div>
           <div class="country-card-body">
@@ -94,7 +100,6 @@
             <span class="btn-circle dark">→</span>
           </div>
         </a>
-
         <a class="country-card" href="/countries/ID">
           <div class="country-card-img" style="background-image: url('/images/indonesia.jpg')"></div>
           <div class="country-card-body">
@@ -106,7 +111,6 @@
             <span class="btn-circle dark">→</span>
           </div>
         </a>
-
         <a class="country-card" href="/countries/PK">
           <div class="country-card-img" style="background-image: url('/images/pakistan.jpg')"></div>
           <div class="country-card-body">
@@ -118,7 +122,6 @@
             <span class="btn-circle dark">→</span>
           </div>
         </a>
-
         <a class="country-card" href="/countries/BR">
           <div class="country-card-img" style="background-image: url('/images/brazil.jpg')"></div>
           <div class="country-card-body">
@@ -130,7 +133,6 @@
             <span class="btn-circle dark">→</span>
           </div>
         </a>
-
         <a class="country-card" href="/countries/NG">
           <div class="country-card-img" style="background-image: url('/images/nigeria.jpg')"></div>
           <div class="country-card-body">
@@ -142,7 +144,6 @@
             <span class="btn-circle dark">→</span>
           </div>
         </a>
-
         <a class="country-card" href="/countries/BD">
           <div class="country-card-img" style="background-image: url('/images/bangladesh.jpg')"></div>
           <div class="country-card-body">
@@ -154,7 +155,6 @@
             <span class="btn-circle dark">→</span>
           </div>
         </a>
-
         <a class="country-card" href="/countries/JP">
           <div class="country-card-img" style="background-image: url('/images/japan.jpg')"></div>
           <div class="country-card-body">
@@ -166,7 +166,6 @@
             <span class="btn-circle dark">→</span>
           </div>
         </a>
-
         <a class="country-card" href="/countries/DE">
           <div class="country-card-img" style="background-image: url('/images/germany.jpg')"></div>
           <div class="country-card-body">
@@ -178,7 +177,6 @@
             <span class="btn-circle dark">→</span>
           </div>
         </a>
-
         <a class="country-card" href="/countries/FR">
           <div class="country-card-img" style="background-image: url('/images/france.jpg')"></div>
           <div class="country-card-body">

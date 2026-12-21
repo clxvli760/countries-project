@@ -446,3 +446,206 @@ a {
     align-items: flex-start;
   }
 }
+/* ===== Приветствие и счётчик ===== */
+.welcome-bar {
+  padding: 22px 0 0;
+}
+
+.welcome-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  background: #fff;
+  border: 1px solid #e2e1d6;
+  border-radius: 16px;
+  padding: 18px 24px;
+  box-shadow: 0 8px 20px rgba(20, 26, 18, 0.06);
+}
+
+.welcome-text h1 {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(22px, 2.6vw, 32px);
+  color: #1d2218;
+}
+
+.welcome-counter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f3f1e6;
+  padding: 8px 14px;
+  border-radius: 999px;
+}
+
+.counter-label {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #6f7863;
+}
+
+.counter-value {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 20px;
+  color: #1d2218;
+}
+
+/* ===== Шапка ===== */
+.site-header {
+  background: #141a12;
+  color: #f3f1e6;
+  padding: 14px 0;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.site-logo {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 22px;
+  letter-spacing: 0.04em;
+  color: #f3f1e6;
+}
+
+.header-menu {
+  position: relative;
+}
+
+.btn-menu {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #f3f1e6;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.menu-icon {
+  width: 14px;
+  height: 2px;
+  background: #f3f1e6;
+  display: inline-block;
+  position: relative;
+}
+
+.menu-icon::before,
+.menu-icon::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 14px;
+  height: 2px;
+  background: #f3f1e6;
+}
+
+.menu-icon::before {
+  top: -5px;
+}
+
+.menu-icon::after {
+  top: 5px;
+}
+
+.menu-list {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 10px;
+  background: #1d2419;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  min-width: 220px;
+  position: absolute;
+  z-index: 10;
+}
+
+.menu-list li a {
+  display: block;
+  padding: 7px 10px;
+  color: #d8dccd;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: 8px;
+}
+
+.menu-list li a:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.header-auth {
+  display: flex;
+  align-items: center;
+}
+
+.auth-btn {
+  background: #f3f1e6;
+  color: #141a12;
+  border: none;
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.auth-btn:hover {
+  background: #fff;
+}
+
+/* ===== Подвал ===== */
+.site-footer {
+  background: #141a12;
+  color: #d8dccd;
+  padding: 26px 0;
+  margin-top: 20px;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.footer-logo {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 20px;
+  color: #f3f1e6;
+  margin-bottom: 4px;
+}
+
+.footer-sub {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #98a186;
+}
+
+.footer-links {
+  display: flex;
+  gap: 18px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
