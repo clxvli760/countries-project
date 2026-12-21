@@ -1,6 +1,8 @@
 var express = require('express')
 var router = express.Router()
 var Country = require('../models/country').Country;
+var checkAuth = require("../middlewares/checkAuth.js");
+
 
 var images = {
     RU: '/images/russia.jpg',
@@ -42,7 +44,7 @@ router.get('/', function (req, res, next) {
 });
 
 /* Страница страны */
-router.get("/:code", async function (req, res, next) {
+router.get("/:code", checkAuth, async function (req, res, next) {
     var countries = await Country.find({ code: req.params.code });
     console.log(countries)
     if (!countries.length) return next(new Error("Нет такой страны в базе"))
