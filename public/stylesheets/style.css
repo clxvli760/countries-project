@@ -649,3 +649,14 @@ a {
 .footer-links a:hover {
   color: #fff;
 }
+
+.site-logo,
+.menu-list li a,
+.auth-btn {
+  text-decoration: none;
+}
+
+.site-logo:hover,
+.menu-list li a:hover {
+  text-decoration: none;
+}
