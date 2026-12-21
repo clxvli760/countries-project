@@ -21,18 +21,27 @@
     
                     <a class="navbar-brand" href="/">Страны</a>
     
-                    <!-- Кнопка «Войти» всегда отдельно, вне выпадающего списка -->
-                    <div class="d-flex align-items-center order-lg-3 ms-auto">
-                        <a class="btn btn-outline-dark btn-sm me-2" href="/logreg">Войти</a>
+                    <ul class="nav navbar-nav navbar-right d-flex align-items-center order-lg-3 ms-auto">
+                        <% if(user) { %>
+                            <form action="/logout" method="post">
+                                <li class="nav-item">
+                                    <button type="submit" class="nav-link">Выйти</button>
+                                </li>
+                            </form>
+                            <% } else { %>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="/logreg">Войти</a>
+                                </li>
+                                <% } %>
+                                    <li class="nav-item">
+                                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                            aria-expanded="false" aria-label="Toggle navigation">
+                                            <span class="navbar-toggler-icon"></span>
+                                        </button>
+                                    </li>
+                    </ul>
     
-                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                            aria-expanded="false" aria-label="Toggle navigation">
-                            <span class="navbar-toggler-icon"></span>
-                        </button>
-                    </div>
-    
-                    <!-- Выпадающий список со странами (без «Войти») -->
                     <div class="collapse navbar-collapse order-lg-2" id="navbarSupportedContent">
                         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                             <li class="nav-item">
