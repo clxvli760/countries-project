@@ -18,14 +18,15 @@
         <div class="shell header-inner">
             <a class="site-logo" href="/">Страны</a>
 
-            <nav class="site-nav">
-                <a href="/" class="nav-pill">Главная</a>
-                <% if(typeof nav=='object' && nav){ nav.forEach(function(item){ %>
-                    <a class="nav-link" href="/countries/<%= item.code %>">
-                        <%= item.name %>
-                    </a>
-                    <% })} %>
-            </nav>
+        <nav class="site-nav">
+            <a href="/" class="nav-pill">Главная</a>
+            <% if(typeof nav=='object' && nav){ nav.forEach(function(item){ %>
+                <a class="nav-link" href="/countries/<%= item.code %>">
+                    <%= item.name %>
+                </a>
+                <% })} %>
+                    <a class="nav-link" href="/logreg">Войти</a>
+        </nav>
 
             <a href="/#countries" class="header-cta">Все страны <span class="cta-dot">→</span></a>
         </div>
