@@ -1,6 +1,14 @@
 <% layout('./layout/page.ejs') %>
 
-<p>Счетчик: <%= counter %></p>
+  <% if(user) {%>
+    <h1>Привет <%= user.username %>
+    </h1>
+    <% }else{ %>
+      <h1>Привет незалогиненный пользователь</h1>
+      <% } %>
+
+        <p>Счетчик: <%= counter %>
+        </p>
 
   <section class="hero-wrap">
     <div class="shell">

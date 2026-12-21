@@ -1,0 +1,11 @@
+var User = require("../models/user").User;
+
+module.exports = async function (req, res, next) {
+    res.locals.user = null
+
+    var users = await User.findById(req.session.user_id);
+    if (users) {
+        res.locals.user = users;
+    }
+    next();
+}
