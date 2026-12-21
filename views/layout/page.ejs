@@ -15,20 +15,34 @@
 <body>
 
     <header class="site-header">
-        <div class="shell header-inner">
-            <a class="site-logo" href="/">Страны</a>
-
-        <nav class="site-nav">
-            <a href="/" class="nav-pill">Главная</a>
-            <% if(typeof nav=='object' && nav){ nav.forEach(function(item){ %>
-                <a class="nav-link" href="/countries/<%= item.code %>">
-                    <%= item.name %>
-                </a>
-                <% })} %>
-                    <a class="nav-link" href="/logreg">Войти</a>
-        </nav>
-
-            <a href="/#countries" class="header-cta">Все страны <span class="cta-dot">→</span></a>
+        <div class="shell">
+            <nav class="navbar bg-body-tertiary">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="/">Страны</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" href="/">Главная</a>
+                            </li>
+                            <% if(typeof nav=='object' && nav){ nav.forEach(function(item){ %>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="/countries/<%= item.code %>">
+                                        <%= item.name %>
+                                    </a>
+                                </li>
+                                <% })} %>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/logreg">Войти</a>
+                                    </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
         </div>
     </header>
 
